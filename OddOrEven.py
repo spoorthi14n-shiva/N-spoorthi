@@ -1,4 +1,4 @@
-#Part 1
+10#Part 1
 number = int(input("Enter a number: "))
 if number % 4 == 0:
     print("The number is a multiple of 4 and is also even")
